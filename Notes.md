@@ -28,6 +28,8 @@
 ...
 2. Update *.xml in defects4j/project/*/*.build.xml, 
 
+
+
 <path id="d4j.test.classpath">
         <path refid="build.classpath"/>
           <pathelement location="${d4j.workdir}/.tests_instrumented"/>
@@ -36,3 +38,7 @@
         <pathelement location="${d4j.workdir}/build-tests"/>
         
     </path>
+
+
+
+3. Known Bug: serialize object exceptions by Jackson, third party class cannot found exception by ASM
