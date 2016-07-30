@@ -41,4 +41,7 @@
 
 
 
-3. Known Bug: serialize object exceptions by Jackson, third party class cannot found exception by ASM
+3. Known Bug: 
+1) serialize object exceptions by Jackson, third party class cannot found exception by ASM. Thus the serialization is incomplete. 
+2) ignore the get() or set() methods w/wout parameters since cannot be serialized by jackson. 
+
