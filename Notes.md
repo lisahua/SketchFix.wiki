@@ -42,6 +42,11 @@
 
 
 3. Known Bug: 
+
 1) serialize object exceptions by Jackson, third party class cannot found exception by ASM. Thus the serialization is incomplete. 
+
 2) ignore the get() or set() methods w/wout parameters since cannot be serialized by jackson. 
 
+3) cannot import 2 at the same time, therefore has to do two steps in preprocess--first insert imports in textual manner, then use ASTRewriter to add getter/setter
+
+4) asm has trouble with 1.7, java 1.4 does not support annotation. Use java 6. 
